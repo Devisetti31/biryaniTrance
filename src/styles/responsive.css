@@ -1,0 +1,26 @@
+/* Responsive Adjustments across 360px, 390px, 768px, 1024px, 1366px, 1920px */
+
+@media (max-width: 639px) {
+  .restaurant-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .mobile-stack {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 390px) {
+  :root {
+    --heading-h1: 1.75rem;
+    --heading-h2: 1.45rem;
+    --heading-h3: 1.1875rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --container-max: 1280px;
+  }
+}

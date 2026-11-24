@@ -1,0 +1,10 @@
+/* src/components/Footer.css */
+
+.site-footer {
+  background-color: #292524;
+  color: #FFF7ED;
+  padding-top: 64px;
+  padding-bottom: 40px;
+  border-top: 4px solid #F97316;
+
+}

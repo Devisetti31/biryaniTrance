@@ -1,0 +1,25 @@
+/* src/pages/About.css */
+
+.about-page {
+  background-color: #FFF7ED;
+}
+
+.about-header {
+  padding: 56px 0 80px;
+  background-color: #292524;
+  color: #FFF7ED;
+  border-bottom: 4px solid #F97316;
+}
+
+.about-card {
+  background-color: #FFFFFF;
+  border: 1px solid #FED7AA;
+  border-radius: 10px;
+  padding: 32px;
+}
+
+.about-cta-banner {
+  padding: 64px 0;
+  background-color: #F97316;
+  color: #FFFFFF;
+}

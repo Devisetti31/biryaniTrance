@@ -1,0 +1,7 @@
+/* src/components/CartItem.css */
+
+.cart-item-card {
+  background-color: #FFFFFF;
+  border: 1px solid #FED7AA;
+  border-radius: 10px;
+}

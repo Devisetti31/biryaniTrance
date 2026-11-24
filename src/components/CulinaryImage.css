@@ -1,0 +1,15 @@
+/* src/components/CulinaryImage.css */
+
+.culinary-image-wrapper {
+  overflow: hidden;
+  background-color: #FFEDD5;
+  position: relative;
+}
+
+.culinary-image-el {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 300ms ease-out;
+}

@@ -1,0 +1,10 @@
+/* src/pages/NotFound.css */
+
+.notfound-page {
+  min-height: 70vh;
+  background-color: #FFF7ED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 16px;
+}

@@ -1,0 +1,12 @@
+/* src/components/ReviewCard.css */
+
+.review-card {
+  background-color: #FFFFFF;
+  border: 1px solid #FED7AA;
+  border-radius: 10px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}

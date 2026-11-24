@@ -1,0 +1,13 @@
+/* src/pages/Orders.css */
+
+.orders-page {
+  min-height: 100vh;
+  background-color: #FFF7ED;
+}
+
+.orders-header {
+  padding: 48px 0 64px;
+  background-color: #292524;
+  color: #FFF7ED;
+  border-bottom: 4px solid #F97316;
+}

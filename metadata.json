@@ -1,0 +1,6 @@
+{
+  "name": "biryanitrans — Handi Biryani & Multi-Cuisine Restaurant",
+  "description": "Official restaurant website and interactive menu for biryanitrans featuring authentic Veg & Non-Veg Dum Biryanis, Tandoori Starters, North & South Indian Mains, Chinese Wok, Breads, Desserts, and Table Reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
