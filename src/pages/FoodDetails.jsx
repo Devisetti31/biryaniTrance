@@ -96,6 +96,10 @@ export const FoodDetails = () => {
               <CulinaryImage
                 src={dish.image}
                 alt={dish.name}
+                priority
+                width={800}
+                height={600}
+                sizes="(max-width: 1023px) calc(100vw - 40px), 580px"
                 className="w-full h-full"
               />
             </div>

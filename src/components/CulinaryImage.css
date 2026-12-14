@@ -6,7 +6,14 @@
   position: relative;
 }
 
+.culinary-image-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .culinary-image-el {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;

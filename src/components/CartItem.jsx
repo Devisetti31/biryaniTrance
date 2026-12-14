@@ -20,8 +20,9 @@ export const CartItem = ({ entry }) => {
           <CulinaryImage
             src={item.image}
             alt={item.name}
-            imagePosition={item.imagePosition}
-            imageScale={item.imageScale}
+            width={96}
+            height={80}
+            sizes="96px"
             className="w-full h-full"
           />
         </Link>

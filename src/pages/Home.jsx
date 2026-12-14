@@ -28,12 +28,13 @@ import { ReviewCard } from '../components/ReviewCard';
 import { SectionTitle } from '../components/SectionTitle';
 import { Button } from '../components/Button';
 import { CulinaryImage } from '../components/CulinaryImage';
+import {
+  HERO_DINING_SPREAD_IMAGE,
+  RESTAURANT_INTERIOR_IMAGE,
+  VEG_PANEER_BIRYANI_IMAGE,
+  NONVEG_HYDERABADI_BIRYANI_IMAGE,
+} from '../assets/images';
 import './Home.css';
-
-const HERO_IMG = '/src/assets/images/hero_dining_spread_1794759551546.jpg';
-const INTERIOR_IMG = '/src/assets/images/restaurant_interior_ambience_1794759556399.jpg';
-const VEG_BIRYANI_IMG = '/src/assets/images/veg_paneer_biryani_handi_1794761423894.jpg';
-const NONVEG_BIRYANI_IMG = '/src/assets/images/hyderabadi_chicken_mutton_biryani_1794761425101.jpg';
 
 const CATEGORY_ICONS = {
   'All Items': Utensils,
@@ -79,8 +80,10 @@ export const Home = () => {
       <section id="home" className="home-hero-section">
         <div className="home-hero-bg">
           <CulinaryImage
-            src={HERO_IMG}
+            src={HERO_DINING_SPREAD_IMAGE}
             alt="biryanitrans sizzling signature dishes spread"
+            priority
+            sizes="100vw"
             className="w-full h-full"
           />
           <div className="home-hero-overlay" />
@@ -299,6 +302,7 @@ export const Home = () => {
                     <CulinaryImage
                       src={offer.image}
                       alt={offer.title}
+                      sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 40vw, 240px"
                       className="w-full h-full"
                     />
                   </div>
@@ -443,15 +447,17 @@ export const Home = () => {
               <div className="lg:col-span-6 grid grid-cols-2 gap-4 items-stretch">
                 <div className="rounded-[12px] overflow-hidden border border-[#FED7AA] h-full min-h-[280px] bg-white">
                   <CulinaryImage
-                    src={NONVEG_BIRYANI_IMG}
+                    src={NONVEG_HYDERABADI_BIRYANI_IMAGE}
                     alt="Non-Veg Hyderabadi, Kolkata, and Malabar Biryanis in copper bowls"
+                    sizes="(max-width: 1023px) 45vw, 280px"
                     className="w-full h-full"
                   />
                 </div>
                 <div className="rounded-[12px] overflow-hidden border border-[#FED7AA] h-full min-h-[280px] bg-white">
                   <CulinaryImage
-                    src={VEG_BIRYANI_IMG}
+                    src={VEG_PANEER_BIRYANI_IMAGE}
                     alt="Vegetarian Paneer Tikka and Jackfruit Handi Dum Biryani"
+                    sizes="(max-width: 1023px) 45vw, 280px"
                     className="w-full h-full"
                   />
                 </div>
@@ -528,8 +534,9 @@ export const Home = () => {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
               <div className="lg:col-span-7 rounded-[12px] overflow-hidden border border-[#FED7AA] min-h-[340px] bg-white">
                 <CulinaryImage
-                  src={INTERIOR_IMG}
+                  src={RESTAURANT_INTERIOR_IMAGE}
                   alt="biryanitrans warm dining room interior"
+                  sizes="(max-width: 1023px) calc(100vw - 40px), 680px"
                   className="w-full h-full"
                 />
               </div>

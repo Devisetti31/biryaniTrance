@@ -1,3 +1,11 @@
+import {
+  HERO_DINING_SPREAD_IMAGE,
+  SAFFRON_BIRYANI_IMAGE,
+  TRUFFLE_RISOTTO_IMAGE,
+  RESTAURANT_INTERIOR_IMAGE,
+  type ResponsiveImageAsset,
+} from '../assets/images';
+
 export interface GalleryItem {
   id: string;
   title: string;
@@ -9,17 +17,17 @@ export interface GalleryItem {
     | 'Dining Experiences'
     | 'Special Events';
   caption: string;
-  image: string;
+  image: string | ResponsiveImageAsset;
   imagePosition?: string;
   imageScale?: number;
   aspectRatio: 'landscape' | 'portrait' | 'square';
   detailTag: string;
 }
 
-const IMG_SPREAD = '/src/assets/images/hero_dining_spread_1794759551546.jpg';
-const IMG_INDIAN = '/src/assets/images/dish_saffron_biryani_1794759552595.jpg';
-const IMG_CONTINENTAL = '/src/assets/images/dish_truffle_risotto_1794759555157.jpg';
-const IMG_INTERIOR = '/src/assets/images/restaurant_interior_ambience_1794759556399.jpg';
+const IMG_SPREAD = HERO_DINING_SPREAD_IMAGE;
+const IMG_INDIAN = SAFFRON_BIRYANI_IMAGE;
+const IMG_CONTINENTAL = TRUFFLE_RISOTTO_IMAGE;
+const IMG_INTERIOR = RESTAURANT_INTERIOR_IMAGE;
 
 export const GALLERY_CATEGORIES = [
   'All',
@@ -39,7 +47,7 @@ export const galleryData: GalleryItem[] = [
     title: 'The Main Arch Dining Hall at Dusk',
     category: 'Restaurant Interior',
     caption: 'Warm terracotta plaster arches, handcrafted walnut tables, and deep burgundy velvet banquettes bathed in brass pendant glow.',
-    image: `${IMG_INTERIOR}?gallery=main-arch-hall`,
+    image: IMG_INTERIOR,
     imagePosition: '50% 50%',
     imageScale: 1.0,
     aspectRatio: 'landscape',
@@ -50,7 +58,7 @@ export const galleryData: GalleryItem[] = [
     title: 'Copper Handi Dum Biryani & Kashmiri Rogan Josh',
     category: 'Food Photography',
     caption: 'Our signature Awadhi Dum Biryani and slow-braised Rogan Josh served in hand-hammered copper vessels with burani raita.',
-    image: `${IMG_INDIAN}?gallery=copper-handi-biryani`,
+    image: IMG_INDIAN,
     imagePosition: '50% 50%',
     imageScale: 1.0,
     aspectRatio: 'landscape',
@@ -61,7 +69,7 @@ export const galleryData: GalleryItem[] = [
     title: 'Wild Chanterelle Risotto & Crisp Sea Bass',
     category: 'Food Photography',
     caption: 'Acquerello carnaroli rice with shaved Umbrian black winter truffle, golden chanterelles, and herb-crusted Mediterranean sea bass.',
-    image: `${IMG_CONTINENTAL}?gallery=chanterelle-risotto`,
+    image: IMG_CONTINENTAL,
     imagePosition: '50% 55%',
     imageScale: 1.0,
     aspectRatio: 'landscape',
@@ -72,7 +80,7 @@ export const galleryData: GalleryItem[] = [
     title: 'Chef’s Table Full Tasting Spread',
     category: 'Dining Experiences',
     caption: 'A communal feast bringing together clay-oven sourdough naan, heirloom salads, truffle ravioli, and traditional curries.',
-    image: `${IMG_SPREAD}?gallery=chefs-table-spread`,
+    image: IMG_SPREAD,
     imagePosition: '50% 55%',
     imageScale: 1.0,
     aspectRatio: 'landscape',
@@ -83,7 +91,7 @@ export const galleryData: GalleryItem[] = [
     title: 'Open Kitchen Culinary Pass & Chef Brigade',
     category: 'Chef Activities',
     caption: 'Our culinary brigade finishing plates to order at the open brass-hooded kitchen pass in the rear arch gallery.',
-    image: `${IMG_INTERIOR}?gallery=open-kitchen-pass`,
+    image: IMG_INTERIOR,
     imagePosition: '76% 48%',
     imageScale: 1.45,
     aspectRatio: 'landscape',
@@ -94,7 +102,7 @@ export const galleryData: GalleryItem[] = [
     title: 'Street-Side Pavilion & Window Table View',
     category: 'Restaurant Exterior',
     caption: 'Natural golden-hour light streaming through our floor-to-ceiling heritage brick and steel-framed street facade.',
-    image: `${IMG_SPREAD}?gallery=window-pavilion`,
+    image: IMG_SPREAD,
     imagePosition: '82% 28%',
     imageScale: 1.32,
     aspectRatio: 'landscape',
@@ -105,7 +113,7 @@ export const galleryData: GalleryItem[] = [
     title: 'Private Wine & Celebration Alcove',
     category: 'Special Events',
     caption: 'Intimate velvet banquette seating arranged for anniversary dinners, private wine pairings, and milestone celebrations.',
-    image: `${IMG_INTERIOR}?gallery=private-wine-alcove`,
+    image: IMG_INTERIOR,
     imagePosition: '24% 68%',
     imageScale: 1.35,
     aspectRatio: 'landscape',
@@ -116,7 +124,7 @@ export const galleryData: GalleryItem[] = [
     title: 'Artisanal Hand-Laminated Truffle Pasta Plating',
     category: 'Chef Activities',
     caption: 'Precision garnishing of sheep-milk ricotta ravioli with shaved black winter truffle and micro-herbs before service.',
-    image: `${IMG_SPREAD}?gallery=truffle-pasta-plating`,
+    image: IMG_SPREAD,
     imagePosition: '80% 74%',
     imageScale: 1.45,
     aspectRatio: 'landscape',
@@ -127,7 +135,7 @@ export const galleryData: GalleryItem[] = [
     title: 'Candlelit Evening Wine & Tasting Service',
     category: 'Dining Experiences',
     caption: 'Curated old-world and new-world wine pairings poured alongside multi-course seasonal menus.',
-    image: `${IMG_CONTINENTAL}?gallery=wine-pairing-service`,
+    image: IMG_CONTINENTAL,
     imagePosition: '75% 25%',
     imageScale: 1.32,
     aspectRatio: 'landscape',

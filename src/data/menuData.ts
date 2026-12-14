@@ -1,3 +1,8 @@
+import {
+  VEG_PANEER_BIRYANI_IMAGE,
+  NONVEG_HYDERABADI_BIRYANI_IMAGE,
+} from '../assets/images';
+
 export interface MenuItem {
   id: string;
   name: string;
@@ -34,12 +39,6 @@ export interface MenuItem {
   dietaryInfo: string[];
   pairingSuggestion: string;
 }
-
-const IMG_SPREAD = '/src/assets/images/hero_dining_spread_1794759551546.jpg';
-const IMG_INDIAN = '/src/assets/images/dish_saffron_biryani_1794759552595.jpg';
-const IMG_CONTINENTAL = '/src/assets/images/dish_truffle_risotto_1794759555157.jpg';
-const IMG_VEG_BIRYANI = '/src/assets/images/veg_paneer_biryani_handi_1794761423894.jpg';
-const IMG_NONVEG_BIRYANI = '/src/assets/images/hyderabadi_chicken_mutton_biryani_1794761425101.jpg';
 
 export const MENU_CATEGORIES = [
   'All Items',
@@ -1188,7 +1187,7 @@ export const specialOffersData = [
     validityText: 'Available Daily · Dine-In & Takeaway (Demo Offer)',
     ctaText: 'Explore All 14 Biryanis',
     ctaLink: '/menu?category=Biryani',
-    image: `${IMG_NONVEG_BIRYANI} ? offer = biryani - festival`,
+    image: NONVEG_HYDERABADI_BIRYANI_IMAGE,
   },
   {
     id: 'promo-sunday-feast',
@@ -1200,6 +1199,6 @@ export const specialOffersData = [
     validityText: 'Fri – Sun · All Day (Demo Offer)',
     ctaText: 'Book Family Table',
     ctaLink: '/reservations',
-    image: `${IMG_VEG_BIRYANI} ? offer = family - feast`,
+    image: VEG_PANEER_BIRYANI_IMAGE,
   },
 ];

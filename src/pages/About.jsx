@@ -14,12 +14,13 @@ import {
 import { SectionTitle } from '../components/SectionTitle';
 import { Button } from '../components/Button';
 import { CulinaryImage } from '../components/CulinaryImage';
+import {
+  HERO_DINING_SPREAD_IMAGE,
+  SAFFRON_BIRYANI_IMAGE,
+  TRUFFLE_RISOTTO_IMAGE,
+  RESTAURANT_INTERIOR_IMAGE,
+} from '../assets/images';
 import './About.css';
-
-const IMG_SPREAD = '/src/assets/images/hero_dining_spread_1794759551546.jpg';
-const IMG_INDIAN = '/src/assets/images/dish_saffron_biryani_1794759552595.jpg';
-const IMG_CONTINENTAL = '/src/assets/images/dish_truffle_risotto_1794759555157.jpg';
-const IMG_INTERIOR = '/src/assets/images/restaurant_interior_ambience_1794759556399.jpg';
 
 const chefsData = [
   {
@@ -27,27 +28,21 @@ const chefsData = [
     role: 'Executive Chef & Culinary Director',
     specialty: 'Flame Tandoor, Dum Biryanis & Bold Spice Blends',
     bio: 'With two decades of high-heat kitchen leadership, Chef Mehra leads our signature spice roasting, charcoal tandoor marinades, and copper handi biryanis.',
-    image: `${IMG_INTERIOR}?chef=vikramaditya`,
-    imagePosition: '75% 45%',
-    imageScale: 1.4,
+    image: RESTAURANT_INTERIOR_IMAGE,
   },
   {
     name: 'Chef Clara Bellini',
     role: 'Head of Continental & Artisan Pasta',
     specialty: 'Hand-Rolled Pasta, Risotto & Wood-Fired Classics',
     bio: 'Trained in Piedmont and Lyon, Chef Bellini oversees our fresh pasta bench, creamy truffle risottos, and crisp pan-seared seafood.',
-    image: `${IMG_CONTINENTAL}?chef=clara`,
-    imagePosition: '50% 50%',
-    imageScale: 1.15,
+    image: TRUFFLE_RISOTTO_IMAGE,
   },
   {
     name: 'Chef Tenzin Namgyal',
     role: 'Master of Wok & Sweet Creations',
     specialty: 'High-Flame Asian Wok & Decadent Desserts',
     bio: 'Combining blazing Cantonese wok technique with irresistible chocolate, saffron, and pistachio desserts.',
-    image: `${IMG_INDIAN}?chef=tenzin`,
-    imagePosition: '30% 50%',
-    imageScale: 1.25,
+    image: SAFFRON_BIRYANI_IMAGE,
   },
 ];
 
@@ -75,8 +70,10 @@ export const About = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
             <div className="lg:col-span-6 rounded-[12px] overflow-hidden border border-[#FED7AA] min-h-[340px] bg-white">
               <CulinaryImage
-                src={IMG_SPREAD}
+                src={HERO_DINING_SPREAD_IMAGE}
                 alt="Communal table spread at biryanitrans"
+                priority
+                sizes="(max-width: 1023px) calc(100vw - 40px), 580px"
                 className="w-full h-full"
               />
             </div>
@@ -216,8 +213,7 @@ export const About = () => {
                   <CulinaryImage
                     src={chef.image}
                     alt={chef.name}
-                    imagePosition={chef.imagePosition}
-                    imageScale={chef.imageScale}
+                    sizes="(max-width: 767px) calc(100vw - 40px), 380px"
                     className="w-full h-full"
                   />
                 </div>
@@ -294,8 +290,9 @@ export const About = () => {
 
             <div className="lg:col-span-6 rounded-[12px] overflow-hidden border border-[#FED7AA] min-h-[360px] bg-white">
               <CulinaryImage
-                src={IMG_INTERIOR}
+                src={RESTAURANT_INTERIOR_IMAGE}
                 alt="biryanitrans warm restaurant interior"
+                sizes="(max-width: 1023px) calc(100vw - 40px), 580px"
                 className="w-full h-full"
               />
             </div>

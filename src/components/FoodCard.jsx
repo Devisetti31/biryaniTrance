@@ -30,6 +30,9 @@ export const FoodCard = ({ dish }) => {
           src={dish.image}
           alt={dish.name}
           fallbackLabel={dish.name}
+          width={800}
+          height={600}
+          sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) calc(50vw - 48px), 384px"
           className="w-full h-full group-hover:scale-105 transition-transform duration-300"
         />
       </Link>
